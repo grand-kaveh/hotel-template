@@ -1,0 +1,253 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Utilities */
+.text-orange {
+    color: rgb(219, 159, 48);
+}
+
+.text-light { 
+    color: white;
+}
+
+.bg-orange {
+    background-color: rgb(219, 159, 48);
+}
+
+.bg-darkk {
+    background-color: #4f4f4f;
+}
+
+.btn {
+    border: none;
+    color: white;
+    padding: 15px;
+    border-radius: 4px;
+}
+
+.btn-dark , .bg-dark {
+    background-color: #333;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.btn-light {
+    background-color: #eee;
+    color: black;
+}
+
+a {
+    text-decoration: none;
+}
+
+header nav {
+    background-color: #333;
+}
+
+header nav .container h3 {
+    float: left;
+    padding: 15px;
+}
+
+header nav .container h3 a {
+    color: #fff;
+}
+
+header nav ul li a:hover , .active  {
+    background-color: #4f4f4f;
+    color: rgb(219, 159, 48);
+}
+
+header nav ul li {
+    float: right;
+    list-style: none;
+}
+
+header nav ul li a {
+    float: right;
+    display: block;
+    padding: 18px 15px;
+    color: #eee;
+}
+
+.container {
+    max-width: 1100px;
+    overflow: auto;
+    margin:auto;
+}
+
+#header-img {
+    background: url('img/showcase.jpg') no-repeat center center / cover;
+    height: 600px;
+}
+
+#header-img .container {
+    text-align: center;
+    padding-top: 140px;
+    color: #fff;
+    overflow: hidden;
+    line-height: 2.5;
+}
+
+#header-img .container h3 {
+    font-size: 38pt;
+}
+
+#header-img .container p {
+    font-size: 15pt;
+    margin-bottom: 15px;
+}
+
+.img-history{
+    background:url('img/photo-1.jpg') no-repeat center center/cover;
+    height: 350px;
+    width: 50%;
+    float: left;
+}
+
+.msg-history {
+    color: white;
+    height: 350px;
+    width: 50%;
+    float: right;
+    text-align: center;
+    padding: 20px;
+    overflow: auto;
+}
+
+.msg-history h4 {
+    font-size: 17pt;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.msg-history p {
+    margin-bottom: 30px;
+}
+
+.cls {
+    clear: both;
+}
+
+.box {
+    box-sizing: border-box;
+    float: left;
+    width: 33.3%;
+    padding: 50px;
+    text-align: center;
+}
+.box p.top {
+    font-weight: bolder;
+}
+.box p.text {
+    margin-top: 25px;
+}
+.box.box-orange {
+    background-color: #f7c08a;
+}
+
+footer {
+    padding: 20px;
+    color: white;
+}
+
+/* about page */
+.msg-about {
+    width: 50%;
+    float: left;
+}
+.msg-about h4 {
+    font-size: 28pt;
+    padding: 15px 0px;
+}
+.img-div-about{
+    width: 50%;
+    float: right;
+}
+
+.img-about-inside{ 
+    border-radius: 50%;
+    height: 300px;
+    width: 100%;
+    padding: 20px;
+}
+
+.testimonial {
+    background: url('img/test-bg.jpg') no-repeat center center / cover;
+    height: 600px;
+}
+
+.testimonial h3 {
+    font-size: 25pt;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.cardbody{
+    background-color: #f7c08a;
+    border: none;
+    border-radius: 5px;
+    padding: 30px;
+    padding-bottom: 50px;
+    margin: 25px;
+    opacity: 0.9;
+}
+
+.cardbody img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 17px;
+}
+
+/* contact us page */
+.container .lead {
+    margin-top: 20px;
+}
+
+.container h1 {
+    margin-top: 25px;
+    font-size: 30pt;
+}
+
+.form-group input, textarea {
+    border: 1px solid #eee;
+    padding: 10px 15px;
+    width: 100%;
+}
+
+.form-group input:focus {
+    border: 1px solid orange !important;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+
+.boxx {
+    text-align: center;
+    width: 33.3%;
+    float: left;
+    padding: 15px;
+    height: 260px;
+}
+
+.boxx i {
+    font-size: 35pt;
+    margin-top: 45px;
+}
+
+.boxx p.text-top {
+    font-weight: bolder;
+    margin-bottom: 25px;
+}

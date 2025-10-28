@@ -1,0 +1,77 @@
+.img-history{
+    background:url('img/photo-1.jpg') no-repeat center center/cover;
+    height: 350px;
+    width: 100%;
+    float: none;
+}
+
+.msg-history {
+    color: white;
+    height: 350px;
+    width: 100%;
+    float: none;
+    text-align: center;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.msg-history .text-center {
+    line-height: 1.5em;
+}
+
+.box {
+    box-sizing: border-box;
+    float: none;
+    width: 100%;
+    padding: 50px;
+    text-align: center;
+}
+
+.msg-about {
+    width: 100% !important;
+    float: none;
+    display: block;
+    padding: 10px;
+}
+.img-div-about{
+    width: 100% !important;
+    float: none;
+
+}
+
+.img-about-inside{ 
+    border-radius: 50%;
+    height: 300px;
+    width: 100%;
+    padding: 20px;
+}
+
+
+
+.testimonial {
+    background: url('img/test-bg.jpg') center center !important;
+    height: 100% !important;
+}
+
+.cardbody{
+    background-color: #f7c08a;
+    border: none;
+    border-radius: 5px;
+    padding: 30px;
+    padding-bottom: 50px;
+    margin: 25px;
+    opacity: 0.9;
+}
+
+.cardbody img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 17px;
+}
+
+.cardbody p {
+    padding-left: 1px;
+    display: block;
+}
